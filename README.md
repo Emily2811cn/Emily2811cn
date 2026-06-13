@@ -1,16 +1,14 @@
-## Hi there 👋
+# Bienvenido a mi repositorio 👋
 
-<!--
-**Emily2811cn/Emily2811cn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Software Engineering en UPSE.  
+Me apasiona el **diseño** y me gustaría especializarme en la creación de **páginas web** y **aplicaciones**.  
 
-Here are some ideas to get you started:
+## 🎯 Metas
+- Aprender más sobre desarrollo frontend y backend.
+- Construir proyectos que combinen diseño atractivo con funcionalidad sólida.
+- Compartir mi progreso y experiencias en este repositorio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Intereses tecnológicos
+- Diseño de interfaces (UI/UX).
+- Desarrollo web con HTML, CSS, JavaScript.
+- Aplicaciones modernas con frameworks.
