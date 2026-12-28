@@ -1,14 +1,29 @@
-# Bienvenido a mi repositorio 👋
+# Hola, soy Emily 👋
 
-Soy estudiante de Software Engineering en UPSE.  
-Me apasiona el **diseño** y me gustaría especializarme en la creación de **páginas web** y **aplicaciones**.  
+Estudiante de Ingeniería de Software en Ecuador, enfocada en el desarrollo de aplicaciones web y la gestión de datos.
 
-## 🎯 Metas
-- Aprender más sobre desarrollo frontend y backend.
-- Construir proyectos que combinen diseño atractivo con funcionalidad sólida.
-- Compartir mi progreso y experiencias en este repositorio.
+## 🛠️ Tecnologías
+**Lenguajes:** Java, Python, JavaScript, TypeScript, SQL
+**Desarrollo:** Angular, React, NestJS, Node.js, JavaFX, FastAPI
+**Datos:** PostgreSQL, SQL Server, Prisma
+**Herramientas:** Git, GitHub Actions, Docker
 
-## 💻 Intereses tecnológicos
-- Diseño de interfaces (UI/UX).
-- Desarrollo web con HTML, CSS, JavaScript.
-- Aplicaciones modernas con frameworks.
+## 📌 Proyectos destacados
+
+### 💧 JASRAPO – Sistema de gestión de agua potable
+Proyecto colaborativo. Participo en el desarrollo de funciones de cobro, como la confirmación de pagos y la emisión de comprobantes.
+
+**Tecnologías:** Angular, NestJS, Prisma, PostgreSQL, Docker
+
+### 🪂 Ecuador Parapente – Vales de regalo
+Aplicación web para generar vales de vuelos en parapente, con panel de administración y vista previa en tiempo real.
+
+**Tecnologías:** React, Vite, Cloudflare Workers, D1
+
+## 🚧 En desarrollo
+
+### 🥟 Plataforma de pedidos de bocaditos
+Aplicación orientada a la presentación de productos y la gestión de pedidos.
+
+## 📫 Contacto
+[LinkedIn](tu-enlace) · tu-correo@ejemplo.com
