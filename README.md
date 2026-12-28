@@ -1,12 +1,11 @@
-# Hola, soy Emily 👋
-
-Estudiante de Ingeniería de Software en Ecuador, enfocada en el desarrollo de aplicaciones web y la gestión de datos.
+# Hola, soy Emily Cruz👋
+Estudiante de Ingeniería de Software | Desarrollo web y bases de datos
 
 ## 🛠️ Tecnologías
-**Lenguajes:** Java, Python, JavaScript, TypeScript, SQL
-**Desarrollo:** Angular, React, NestJS, Node.js, JavaFX, FastAPI
-**Datos:** PostgreSQL, SQL Server, Prisma
-**Herramientas:** Git, GitHub Actions, Docker
+- **Lenguajes:** Java, Python, JavaScript, TypeScript, SQL
+- **Desarrollo:** Angular, React, NestJS, Node.js, JavaFX, FastAPI
+- **Datos:** PostgreSQL, SQL Server, Prisma
+- **Herramientas:** Git, GitHub Actions, Docker
 
 ## 📌 Proyectos destacados
 
