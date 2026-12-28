@@ -25,5 +25,4 @@ Aplicación web para generar vales de vuelos en parapente, con panel de administ
 ### 🥟 Plataforma de pedidos de bocaditos
 Aplicación orientada a la presentación de productos y la gestión de pedidos.
 
-## 📫 Contacto
-[LinkedIn](tu-enlace) · tu-correo@ejemplo.com
+
